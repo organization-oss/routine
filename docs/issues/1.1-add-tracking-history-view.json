@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Add tracking history view",
+  "context": "Dated entries exist in the data envelope but there is no way to inspect changes over time.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add a small time-series view over dated routine entries.",
+    "expected_outcome": "The dashboard summarizes routine entries over time using only the static local dataset.",
+    "acceptance_criteria": [
+      "History reads dated entries from data/routine",
+      "View shows a clear time-series or table with dates and values",
+      "Missing history renders an empty state"
+    ]
+  },
+  "attempts": []
+}
