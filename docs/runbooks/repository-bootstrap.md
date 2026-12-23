@@ -21,7 +21,7 @@ See `infra/config/bootstrap.json`.
 
 ```json
 {
-  "repository": "gardusi-gustavo/routine",
+  "repository": "organization-oss/routine",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
