@@ -1,7 +1,11 @@
 # Agent contract
 
-- The site is static. No server, no runtime database call.
-- Read data from the local `data/` directory at build time only.
-- Never add secrets or personal data.
-- Never edit data outside a pull request.
-- Keep the build deterministic.
+Shared base:
+https://github.com/organization-oss/.github/blob/main/templates/base/AGENTS.md
+
+Dashboard rules:
+https://github.com/organization-oss/.github/blob/main/templates/pages/dashboards/AGENTS.md
+
+## Local rules
+
+- Routine plans and rules live in `docs/coding.md` and `docs/diet.md`.
